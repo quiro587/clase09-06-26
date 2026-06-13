@@ -1,0 +1,14 @@
+# Ignore Maven build output
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+
+# Ignore IDE settings
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Ignore temporary/log files
+.github/
+*.log

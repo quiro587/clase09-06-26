@@ -1,0 +1,30 @@
+### Agregar Producto - Éxito
+POST http://localhost:8080/api/carrito/agregar
+Content-Type: application/json
+
+{
+  "productId": 1,
+  "cantidad": 5
+}
+
+###
+
+### Agregar Producto - Stock Insuficiente
+POST http://localhost:8080/api/carrito/agregar
+Content-Type: application/json
+
+{
+  "productId": 3,
+  "cantidad": 12
+}
+
+###
+
+### Agregar Producto - Error Inesperado
+POST http://localhost:8080/api/carrito/agregar
+Content-Type: application/json
+
+{
+  "productId": 2,
+  "cantidad": 5
+}
